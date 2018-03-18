@@ -30,7 +30,8 @@ This is a measure of risk factors brought together into a risk index. On this sc
 
 # Development of Socio-Spatial Isolation Matrix
 
-The Spatial risk and Social risk index / scores where classified against each other in tertiles. This was put together in a bivariate choropleth map following the methodology found here [http://www.joshuastevens.net/cartography/make-a-bivariate-choropleth-map/](bivariate choropleth example)
+The Spatial risk and Social risk index / scores where classified against each other in tertiles. This was put together in a bivariate choropleth map following the methodology found here, see [bivariate choropleth map](http://www.joshuastevens.net/cartography/make-a-bivariate-choropleth-map) 
+
 
 # Here is the Socio-Spatial Isolation map
 
