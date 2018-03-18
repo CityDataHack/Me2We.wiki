@@ -11,7 +11,7 @@ The following map shows the roads in Barking and Dagenham by their integration s
 
 
 Using data from Space Syntax it has been possible to aggregate the integration of the roads at LSOA level by taking the mean value from score per road which falls wholly or partially within that LSOA.
-![spatial LSOA](https://github.com/CityDataHack/Me2We/blob/master/Maps/Social%20Isolation%20LSOA%20level.png)
+![spatial LSOA](https://github.com/CityDataHack/Me2We/blob/master/Maps/Spatial%20Isolation%20LSOA%20level.png)
 
 # Social Isolation Index
 
