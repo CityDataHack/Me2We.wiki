@@ -34,7 +34,7 @@ The Spatial risk and Social risk index / scores where classified against each ot
 
 # Here is the Socio-Spatial Isolation map
 
-
+Variable 1 is social, Variable 2 is spatial
 
 ![Socio-Spatial](https://github.com/CityDataHack/Me2We/blob/master/Maps/Socio-Spatial%20Isolation.png)
 
