@@ -1,4 +1,4 @@
-CityDataHack March 2018# 
+# CityDataHack March 2018
 
 The problem the team chose to work on was Social Isolation
 
